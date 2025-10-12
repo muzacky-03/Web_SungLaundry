@@ -1,6 +1,10 @@
 <!doctype html>
 <html lang="id">
   <head>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Laundry App</title>
@@ -602,8 +606,8 @@
     
     <!-- Background animasi yang lebih WAH dan aesthetic -->
     <div class="animated-background">
-      <div class="particles">
-        <div class="particle"></div>
+      <div class="particles" aria-hidden="true">
+        <div class="particle" aria-hidden="true"></div>
         <div class="particle"></div>
         <div class="particle"></div>
         <div class="particle"></div>
@@ -617,26 +621,26 @@
         <div class="particle"></div>
       </div>
       
-      <div class="gradient-rings">
+      <div class="gradient-rings" aria-hidden="true">
         <div class="ring ring-1"></div>
         <div class="ring ring-2"></div>
         <div class="ring ring-3"></div>
       </div>
       
-      <div class="floating-shapes">
+      <div class="floating-shapes" aria-hidden="true">
         <div class="shape shape-circle"></div>
         <div class="shape shape-triangle"></div>
         <div class="shape shape-square"></div>
         <div class="shape shape-blob"></div>
       </div>
       
-      <div class="glowing-dots">
+      <div class="glowing-dots" aria-hidden="true">
         <div class="glow-dot"></div>
         <div class="glow-dot"></div>
         <div class="glow-dot"></div>
       </div>
       
-      <div class="waves">
+      <div class="waves" aria-hidden="true">
         <div class="wave wave1"></div>
         <div class="wave wave2"></div>
         <div class="wave wave3"></div>
@@ -756,7 +760,7 @@
       <div class="container">
         <div class="row align-items-center">
           <div class="col-md-4 mb-4 mb-md-0">
-            <img src="../assets/img/logo_laundry.jpeg" alt="About Laundry" class="img-fluid rounded shadow">
+            <img src="../assets/img/logo_laundry.jpeg" alt="About Laundry" class="img-fluid rounded shadow" loading="lazy" decoding="async">
           </div>
           <div class="col-md-6">
             <h2 class="fw-bold mb-4">Tentang SungLaundry</h2>
@@ -779,7 +783,7 @@
       </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script>
       // Smooth scrolling untuk anchor links
       document.querySelectorAll('a[href^="#"]').forEach(anchor => {

@@ -79,10 +79,15 @@ $transactions = $pdo->query('SELECT t.*, m.nama as member_name, u.nama as user_n
 <!doctype html>
 <html lang="id">
 <head>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Transaksi - Laundry App</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/app.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body {
@@ -544,7 +549,7 @@ $transactions = $pdo->query('SELECT t.*, m.nama as member_name, u.nama as user_n
         </div>
     </nav>
 
-    <div class="container container-main">
+    <div class="container container-main content-auto">
         <h2 class="page-title"><i class="fas fa-exchange-alt me-2"></i>Manajemen Transaksi</h2>
         
         <?php if($errors): ?>
@@ -697,6 +702,6 @@ $transactions = $pdo->query('SELECT t.*, m.nama as member_name, u.nama as user_n
     addRow();
     </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
